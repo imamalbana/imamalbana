@@ -11,18 +11,8 @@
 </picture>
 
 <p>
-  <a href="https://www.linkedin.com/in/imamalbana"><picture>
-    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/header/button-linkedin-dark-mobile.svg">
-    <source media="(max-width: 600px)" srcset="./assets/header/button-linkedin-light-mobile.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/header/button-linkedin-dark.svg">
-    <img src="./assets/header/button-linkedin-light.svg" alt="LinkedIn">
-  </picture></a>&nbsp;&nbsp;
-  <a href="mailto:imamalbana123@gmail.com"><picture>
-    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/header/button-email-dark-mobile.svg">
-    <source media="(max-width: 600px)" srcset="./assets/header/button-email-light-mobile.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/header/button-email-dark.svg">
-    <img src="./assets/header/button-email-light.svg" alt="Email">
-  </picture></a>
+  <a href="https://www.linkedin.com/in/imamalbana"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/header/button-linkedin-dark-mobile.svg"><source media="(max-width: 600px)" srcset="./assets/header/button-linkedin-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/header/button-linkedin-dark.svg"><img src="./assets/header/button-linkedin-light.svg" alt="LinkedIn"></picture></a>&nbsp;&nbsp;
+  <a href="mailto:imamalbana123@gmail.com"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/header/button-email-dark-mobile.svg"><source media="(max-width: 600px)" srcset="./assets/header/button-email-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/header/button-email-dark.svg"><img src="./assets/header/button-email-light.svg" alt="Email"></picture></a>
 </p>
 
 <br>
@@ -79,16 +69,6 @@
 </picture>
 
 <p>
-  <a href="https://www.linkedin.com/in/imamalbana"><picture>
-    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/sections/contact-linkedin-dark-mobile.svg">
-    <source media="(max-width: 600px)" srcset="./assets/sections/contact-linkedin-light-mobile.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/sections/contact-linkedin-dark.svg">
-    <img src="./assets/sections/contact-linkedin-light.svg" alt="LinkedIn — linkedin.com/in/imamalbana">
-  </picture></a>&nbsp;&nbsp;
-  <a href="mailto:imamalbana123@gmail.com"><picture>
-    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/sections/contact-email-dark-mobile.svg">
-    <source media="(max-width: 600px)" srcset="./assets/sections/contact-email-light-mobile.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/sections/contact-email-dark.svg">
-    <img src="./assets/sections/contact-email-light.svg" alt="Email — imamalbana123@gmail.com">
-  </picture></a>
+  <a href="https://www.linkedin.com/in/imamalbana"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/sections/contact-linkedin-dark-mobile.svg"><source media="(max-width: 600px)" srcset="./assets/sections/contact-linkedin-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/sections/contact-linkedin-dark.svg"><img src="./assets/sections/contact-linkedin-light.svg" alt="LinkedIn — linkedin.com/in/imamalbana"></picture></a>&nbsp;&nbsp;
+  <a href="mailto:imamalbana123@gmail.com"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/sections/contact-email-dark-mobile.svg"><source media="(max-width: 600px)" srcset="./assets/sections/contact-email-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/sections/contact-email-dark.svg"><img src="./assets/sections/contact-email-light.svg" alt="Email — imamalbana123@gmail.com"></picture></a>
 </p>
